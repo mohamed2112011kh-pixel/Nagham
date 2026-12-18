@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagham | نغمة</title>
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+    <header class="main-header">
+        <h1>Nagham</h1>
+
+        <form id="search-form">
+            <input id="search-input" type="search" placeholder="Search songs or artists...">
+            <button id="search-btn" type="submit">Search</button>
+        </form>
+
+        <nav class="song-navigation">
+            <button id="all-songs-btn" class="active">All Songs</button>
+            <button id="favorites-btn">♥ My Favorites</button>
+        </nav>
+    </header>
+    <main>
+       <h2>My music library</h2> 
+       <button id="add-song-btn" type="button">Add New Song</button>
+       <h3>Filter by mood</h3>
+       <ul>
+        <li><button>All</button></li>      
+            
+        <li><button>Rock</button></li>        
+        
+        <li><button>Chill</button></li>       
+         
+        <li><button>Rap</button></li>       
+         
+        <li><button>Classic</button></li>
+    
+       </ul>
+       <section>
+        <h2>My Songs</h2>
+        <div id="songs-container"></div>
+       </section>
+    </main>
+    <dialog id="song-dialog">
+        <div class="dialog-header">
+            <h2>Add New Song</h2>
+            <button id="close-dialog-btn" type="button" aria-label="Close dialog">×</button>
+        </div>
+        <form>
+            <label for="song-title">Song Title</label>
+            <input id="song-title" type="text" placeholder="Enter song title" required>
+            <label for="artist">Artist</label>
+            <input id="artist" type="text" placeholder="Enter artist name" required>
+            <label for="year">Release Year</label>
+            <input id="year" type="number" placeholder="Enter release year" min="1900" required>
+            <label for="rating">Rating</label>
+            <select id="rating" required>
+                <option value="1">1 Star</option>
+                <option value="2">2 Stars</option>
+                <option value="3">3 Stars</option>
+                <option value="4">4 Stars</option>
+                <option value="5" selected>5 Stars</option>
+            </select>
+            <label for="mood">Mood</label>
+            <select id="mood" required>
+                <option value="rock">Rock</option>
+                <option value="chill">Chill</option>
+                <option value="rap">Rap</option>
+                <option value="classic">Classic</option>
+            </select>
+            <label for="cover">Album Cover URL</label>
+            <input id="cover" type="url" placeholder="Enter image URL" required>
+            <label for="favorite">Add to Favorites</label>
+            <input id="favorite" type="checkbox">
+            <button type="submit">Save Song</button>
+            <button id="cancel-btn" type="button">Cancel</button>
+        </form>
+    </dialog>
+    <footer>
+        Made with love
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
