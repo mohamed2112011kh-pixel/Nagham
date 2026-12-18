@@ -86,6 +86,21 @@ if (initializationDone === null) {
 } else {
     songs = JSON.parse(savedSongs) || [];
 }
+// Update default song covers
+const defaultCovers = {
+    "Blinding Lights": "images/blinding-lights.jpg",
+    "Perfect": "images/perfect.jpg",
+    "Lose Yourself": "images/lose-yourself.jpg",
+    "Someone Like You": "images/someone-like-you.jpg"
+};
+
+songs.forEach(function (song) {
+    if (defaultCovers[song.title]) {
+        song.cover = defaultCovers[song.title];
+    }
+});
+
+localStorage.setItem("nagham-songs", JSON.stringify(songs));
 
 let currentMood = "all";
 let editingSongId = null;
