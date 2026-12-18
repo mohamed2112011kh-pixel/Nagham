@@ -34,7 +34,7 @@ const sampleSongs = [
         year: 2019,
         rating: 5,
         mood: "rock",
-        cover: "https://placehold.co/600x600/241b35/ffffff?text=Blinding+Lights",
+        cover: "images/blinding-lights.jpg",
         favorite: true
     },
     {
@@ -44,7 +44,7 @@ const sampleSongs = [
         year: 2017,
         rating: 4,
         mood: "chill",
-        cover: "https://placehold.co/600x600/24334a/ffffff?text=Perfect",
+        cover: "images/perfect.jpg",
         favorite: false
     },
     {
@@ -54,7 +54,7 @@ const sampleSongs = [
         year: 2002,
         rating: 5,
         mood: "rap",
-        cover: "https://placehold.co/600x600/392b24/ffffff?text=Lose+Yourself",
+        cover: "images/lose-yourself.jpg",
         favorite: false
     },
     {
@@ -64,7 +64,7 @@ const sampleSongs = [
         year: 2011,
         rating: 4,
         mood: "classic",
-        cover: "https://placehold.co/600x600/302b38/ffffff?text=Someone+Like+You",
+        cover: "images/someone-like-you.jpg",
         favorite: true
     }
 ];
